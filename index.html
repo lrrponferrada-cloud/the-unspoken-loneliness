@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Unspoken Loneliness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="top">
+
+    <a class="brand" href="#top">
+        ♡ The Unspoken Loneliness
+    </a>
+
+    <nav class="nav">
+        <a href="#artwork">The Artwork</a>
+        <a href="#silence">Behind the Silence</a>
+        <a href="#reflection">A Quiet Moment</a>
+        <a href="#hope">Find Hope</a>
+    </nav>
+
+</header>
+
+<main id="top">
+
+    <!-- Main section -->
+
+    <section class="hero wrap">
+
+        <div class="hero-copy">
+
+            <p class="eyebrow">A MENTAL HEALTH ADVOCACY</p>
+
+            <h1>The Unspoken<br>
+                <em>Loneliness.</em>
+            </h1>
+
+            <p>
+                There are moments when we are surrounded by people,
+                yet still feel alone. Some feelings remain unspoken,
+                even to the people we love most.
+            </p>
+
+            <a class="cta" href="#artwork">
+                Explore the Artwork
+            </a>
+
+        </div>
+
+        <figure>
+
+            <div class="scene">
+                <img src="artwork.png"
+                     alt="The Lonely Perch by Ronalie Ponferrada">
+            </div>
+
+            <figcaption class="caption">
+                The Lonely Perch | Original photograph by Ronalie Ponferrada
+            </figcaption>
+
+        </figure>
+
+    </section>
+
+    <!-- Advocacy quotation -->
+
+    <section class="band">
+
+        <p>
+            "I have somewhere to stay, but it doesn't always
+            <em>feel like home.</em>"
+        </p>
+
+    </section>
+
+    <!-- Artwork and symbolism -->
+
+    <section class="artwork" id="artwork">
+
+        <div class="wrap">
+
+            <div class="art-intro">
+
+                <div>
+
+                    <p class="eyebrow">INTERACTIVE WEB DESIGN</p>
+
+                    <h2>The Lonely Perch</h2>
+
+                    <p class="art-quote">
+                        Some feelings are carried in silence.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <p>
+                        I took this photograph because I saw a part
+                        of myself in the little bird. It has a place
+                        to stay, but it is alone. Just like me, it has
+                        a shelter, yet a shelter is not the same as
+                        being home with the people I love.
+                    </p>
+
+                    <p>
+                        Through interactive web design, I bring my
+                        photograph and visual elements together to
+                        express feelings I do not always talk about.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="symbolism">
+
+                <div>
+                    <h3>The Bird</h3>
+                    <p>A person living away from family.</p>
+                </div>
+
+                <div>
+                    <h3>The Birdhouse</h3>
+                    <p>A place to stay, but not the same as home.</p>
+                </div>
+
+                <div>
+                    <h3>The Cage</h3>
+                    <p>Responsibilities and circumstances that keep us apart.</p>
+                </div>
+
+                <div>
+                    <h3>The Shadows</h3>
+                    <p>The loneliness we often keep to ourselves.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Interactive emotional messages -->
+
+    <section class="story" id="silence">
+
+        <div class="wrap">
+
+            <p class="eyebrow">BEHIND THE SILENCE</p>
+
+            <h2>What We Say. What We Feel.</h2>
+
+            <p>
+                Choose a phrase to uncover an emotion
+                that might be hidden behind it.
+            </p>
+
+            <div class="expressions">
+
+                <div class="expression">
+
+                    <button class="reveal"
+                            aria-expanded="false"
+                            aria-controls="feeling1">
+                        "I'm okay."
+                        <span class="chevron">+</span>
+                    </button>
+
+                    <p class="hidden-feeling" id="feeling1" hidden>
+                        Sometimes I'm not okay, but I don't know how to say it.
+                    </p>
+
+                </div>
+
+                <div class="expression">
+
+                    <button class="reveal"
+                            aria-expanded="false"
+                            aria-controls="feeling2">
+                        "I'm just busy."
+                        <span class="chevron">+</span>
+                    </button>
+
+                    <p class="hidden-feeling" id="feeling2" hidden>
+                        Keeping busy helps, but there are nights
+                        when I wish I could be home.
+                    </p>
+
+                </div>
+
+                <div class="expression">
+
+                    <button class="reveal"
+                            aria-expanded="false"
+                            aria-controls="feeling3">
+                        "Don't worry about me."
+                        <span class="chevron">+</span>
+                    </button>
+
+                    <p class="hidden-feeling" id="feeling3" hidden>
+                        I don't want to burden anyone, but I wish
+                        someone would ask how I'm really doing.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Private reflection section -->
+
+    <section class="reflection" id="reflection">
+
+        <div class="wrap">
+
+            <div class="intro-copy">
+
+                <p class="eyebrow">A QUIET MOMENT</p>
+
+                <h2>Words I Never Said.</h2>
+
+                <p>
+                    Give yourself a moment to acknowledge
+                    what you feel. You do not have to find
+                    the perfect words.
+                </p>
+
+            </div>
+
+            <div class="notebook">
+
+                <label for="journal">
+                    If I could say what is on my mind...
+                </label>
+
+                <textarea id="journal"
+                          placeholder="Write your thoughts here...">
+</textarea>
+
+                <div class="notebook-actions">
+
+                    <small>
+                        Your words stay on this page.
+                        Nothing is submitted or stored by the website.
+                    </small>
+
+                    <button id="clear" class="soft-button">
+                        Clear Note
+                    </button>
+
+                </div>
+
+                <p id="journal-status" aria-live="polite"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Interactive light -->
+
+    <section class="hope wrap" id="hope">
+
+        <div>
+
+            <p class="eyebrow">A LITTLE LIGHT</p>
+
+            <h2>Even in the Quiet,<br>You Matter.</h2>
+
+            <p>
+                Loneliness is not a weakness. It is okay
+                to miss the people you love, to reach out,
+                and to ask someone you trust to listen.
+            </p>
+
+        </div>
+
+        <div class="light-panel" id="lamp-panel">
+
+            <div class="lamp"></div>
+
+            <p class="light-message" id="light-message"
+               aria-live="polite">
+                Let a small light remind you that
+                the quiet need not last forever.
+            </p>
+
+            <button class="light-button" id="light-control"
+                    aria-pressed="false">
+                Turn on the Light
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+
+    <p>Advocacy by Ronalie Ponferrada</p>
+
+    <p>The Unspoken Struggles | Art Appreciation</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
